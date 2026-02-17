@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smederevo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="kontakt.js">
+    <link rel="stylesheet" href="BebasNeue-Regular.ttf">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div class="site">
+        <header class="group">
+            <div class="logo">
+                <h1>Smederevo</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Početna</a></li>
+                    <li><a href="destinacije.html">Destinacije</a></li>
+                    <li><a href="dogadjaji.html">Događaji</a></li>
+                    <li><a href="galerija.html">Galerija</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+                </ul>
+            </nav> 
+        </header> <hr> <br><br>
+
+        <section class="group main">
+            <h2 class="kontaktNaslov">Kontakt</h2>
+            <div class="primary content">
+                <div class="inner">     
+                    <form class="contact-form">
+                        <label for="name"><i class="fa-solid fa-user" style="color: #000000;"></i> Ime i prezime:</label>
+                        <input type="text" id="name" name="name" placeholder="Unesite Vaše ime i prezime" required>
+
+                        <label for="email"><i class="fa-solid fa-envelope" style="color: #000000;"></i> Email:</label>
+                        <input type="email" id="email" name="email" placeholder="smederevo@gmail.com" required>
+
+                        <label for="password"><i class="fa-solid fa-user" style="color: #000000;"></i> Lozinka:</label>
+                        <input type="password" id="pass" name="pass" placeholder="Lozinka" required maxlength="6" required>
+                        <span id="passError" class="error-message"></span>
+
+                        <label for="confirmPassword">Potvrdi lozinku:</label>
+                        <input type="password" id="confirmPass" name="confirmPass" placeholder="Potvrdi lozinku" required maxlength="6" required>
+                        <span id="confirmPassError" class="error-message"></span>
+
+                        <button onclick="validateForm()">Potvrdi</button> <br> <br>
+
+
+                        <label for="tel"><i class="fa-solid fa-phone" style="color: #000000;"></i> Telefon:</label>
+                        <input type="tel" id="tel" name="tel" required pattern="[0-9] {10} | [0-9]{3}/[0-9]{3}/[0-9]{4} | [0-9]{3}-[0-9]{3}-[0-9]{4}" placeholder="012/345/678" required>
+
+                        <label for="message"><i class="fa-solid fa-pen-to-square" style="color: #000000;"></i> Poruka:</label>
+                        <textarea style="resize: none;" id="message" name="message" rows="4" placeholder="Unesite tekst Vaše poruke"></textarea>
+
+                        <button type="submit">Pošalji</button>
+                    </form>
+                </div>
+                <div class="mapa">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d45404.68778496735!2d20.88466579465143!3d44.6625809930742!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47509391ba985a39%3A0xcb5787c17b2e1e1!2z0KHQvNC10LTQtdGA0LXQstC-!5e0!3m2!1ssr!2srs!4v1707407038949!5m2!1ssr!2srs" 
+                    style="border:0;" width="100%" height="620px" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>     
+        </section>  
+    </div>
+
+        <footer class="main-footer">
+            <ul>
+                <li><a href="destinacije.html">Destinacije</a></li>
+                <li><a href="dogadjaji.html">Događaji</a></li>                 
+                <li><a href="kontakt.html">Kontakt</a></li>
+                <li><a href="mapasajta.html">Mapa sajta</a></li>    
+            </ul>
+        </footer>
+    
+
+</body>
+</html>

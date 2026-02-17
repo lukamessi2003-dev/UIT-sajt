@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <style>
+
+        .tabela td{
+            background-color: aqua;
+        }
+        .prva:hover{
+            background-color: blue;
+        }
+        .druga:hover{
+            background-color: rgb(255, 0, 0);
+        }
+        .treca:hover{
+            background-color: rgb(23, 160, 19);
+        }
+        .ceta:hover{
+            background-color: rgb(255, 251, 0);
+        }
+        .peta:hover{
+            background-color: rgb(202, 0, 202);
+        }
+
+    </style>
+
+    <table border="2" class="tabela">
+        <tr align="right">
+            <td class="prva" rowspan="2">1</td>
+            <td class="druga" colspan="2">2</td>
+        </tr>
+            
+        <tr valign="top">
+            <td class="treca" >3</td>
+            <td class="ceta" rowspan="2">4</td>
+        </tr>
+
+        <tr>
+            <td class="peta" colspan="2">5</td>
+        </tr>
+    </table> <br><br><br>
+
+    <table border="2">
+        <tr>
+            <td class="ime"><b>Month</b></td>
+            <td class="ime"><b>Saving</b></td>
+            <td class="ime"><b>Savings for holiday!</b></td>
+        </tr>
+        <tr>
+            <td>January</td>
+            <td>$100</td>
+            <td rowspan="2">$100</td>
+        </tr>
+        <tr>
+            <td>February</td>
+            <td>$80</td>
+        </tr>
+    </table> <br> <br> <br>
+
+    <table border="2">
+        <tr>
+            <td><b>Name</b></td>
+            <td><b>Bill Gates</b></td>
+        </tr>
+        <tr>
+            <td rowspan="2"><b>Telephone</b></td>
+            <td>1653464363</td>
+        </tr>
+        <tr>
+            <td>3456451543</td>
+        </tr>
+    </table> <br> <br> <br>
+
+
+    <div style=" display: flex; flex-direction: row; justify-content: center; gap: 10px;">
+        <button style="background-color: green; color: white; border: none;  height: 50px; width: 50px;">Green</button>
+        <button style="background-color: blue; color: white; border: none; height: 50px; width: 50px;" >Blue</button>
+        <button style="background-color: red; color: white; border: none; height: 50px; width: 50px;">Red</button>
+        <button style="background-color: grey; color: white; border: none; height: 50px; width: 50px;">Grey</button>
+        <button style="background-color: black; color: white; border: none; height: 50px; width: 50px;">Black</button>
+    </div> <br> <br> <br>
+
+    <nav style="background-color: grey; line-height: 30px; display: flex; justify-content: space-between; padding: 0 20px 0 20px;">
+        <a href="" style="color: yellow;">ovo je link</a>
+        <a href="" style="color: yellow;">ovo je link</a>
+        <a href="" style="color: yellow;">ovo je link</a>
+    </nav>
+
+
+
+
+    
+</body>
+</html>
